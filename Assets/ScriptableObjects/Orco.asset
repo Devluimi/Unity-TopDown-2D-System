@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6123e0621ca9a9428a21550d8cde6fe, type: 3}
+  m_Name: Orco
+  m_EditorClassIdentifier: 
+  title: Orco
+  visualPrefab: {fileID: 6661752488839947315, guid: 1b89b47169510b3408f942168d36010e, type: 3}
+  drop: {fileID: 0}
+  weight: 100
+  tipo: 2
+  Str: 5
+  agi: 4
+  res: 2
+  per: 1
+  inte: 5
